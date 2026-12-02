@@ -8,6 +8,10 @@ socialImage: my-images/cover.png
 # 2026
 
 
+|           |                                                                                                               |
+| --------- | ------------------------------------------------------------------------------------------------------------- |
+| Nov 28-29 | Advent of the avvento, a special event von GIGGIDALESSIO, at [Bears in the Park](https://bearsinthepark.org/) |
+
 |         |                                                                                              |
 | ------- | -------------------------------------------------------------------------------------------- |
 | Dec 1-4 | Teaching  _Generative Sound and Visual Art_ at [FH Salzburg](https://www.fh-salzburg.ac.at/) |
